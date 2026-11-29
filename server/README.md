@@ -42,7 +42,7 @@ Caddy, the settings app and the timer together use around 40 MB.
 
 ```bash
 sudo apt install -y docker.io docker-compose-v2
-git clone https://github.com/SmartSparkCoding/zonic /opt/zonic
+git clone https://github.com/JacobNavaratne/zonic /opt/zonic
 sudo /opt/zonic/server/host/install.sh
 ```
 

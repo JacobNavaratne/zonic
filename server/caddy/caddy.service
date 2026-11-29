@@ -1,6 +1,6 @@
 [Unit]
 Description=Caddy, the front door for the Zonic web session
-Documentation=https://github.com/SmartSparkCoding/zonic
+Documentation=https://github.com/JacobNavaratne/zonic
 After=network-online.target
 Wants=network-online.target
 

@@ -97,7 +97,7 @@ public partial class WhatsNewWindow : Window
         try
         {
             var request = new HttpRequestMessage(HttpMethod.Get,
-                $"https://api.github.com/repos/SmartSparkCoding/zonic/releases/tags/v{_version}");
+                $"https://api.github.com/repos/JacobNavaratne/zonic/releases/tags/v{_version}");
             request.Headers.TryAddWithoutValidation("User-Agent", "Zonic for Windows");
             request.Headers.TryAddWithoutValidation("Accept", "application/vnd.github+json");
 
@@ -179,7 +179,7 @@ public partial class WhatsNewWindow : Window
     {
         try
         {
-            Process.Start(new ProcessStartInfo($"https://github.com/SmartSparkCoding/zonic/releases/tag/v{_version}")
+            Process.Start(new ProcessStartInfo($"https://github.com/JacobNavaratne/zonic/releases/tag/v{_version}")
             {
                 UseShellExecute = true
             });

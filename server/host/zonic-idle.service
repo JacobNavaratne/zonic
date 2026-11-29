@@ -1,6 +1,6 @@
 [Unit]
 Description=Stop the Zonic web session once nobody has been connected for a while
-Documentation=https://github.com/SmartSparkCoding/zonic
+Documentation=https://github.com/JacobNavaratne/zonic
 After=docker.service
 Requires=docker.service
 

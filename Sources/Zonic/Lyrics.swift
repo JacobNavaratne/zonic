@@ -107,7 +107,7 @@ final class LyricsService {
         guard let url = components.url else { completion(nil); return }
 
         var request = URLRequest(url: url)
-        request.setValue("Zonic for macOS (https://github.com/SmartSparkCoding/zonic)",
+        request.setValue("Zonic for macOS (https://github.com/JacobNavaratne/zonic)",
                          forHTTPHeaderField: "User-Agent")
 
         session.dataTask(with: request) { [weak self] data, _, _ in
@@ -141,7 +141,7 @@ final class LyricsService {
         guard let url = components.url else { completion(nil); return }
 
         var request = URLRequest(url: url)
-        request.setValue("Zonic for macOS (https://github.com/SmartSparkCoding/zonic)",
+        request.setValue("Zonic for macOS (https://github.com/JacobNavaratne/zonic)",
                          forHTTPHeaderField: "User-Agent")
 
         session.dataTask(with: request) { [weak self] data, _, _ in

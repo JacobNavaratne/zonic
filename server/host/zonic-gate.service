@@ -1,6 +1,6 @@
 [Unit]
 Description=Zonic web session control panel
-Documentation=https://github.com/SmartSparkCoding/zonic
+Documentation=https://github.com/JacobNavaratne/zonic
 After=network-online.target docker.service
 Wants=network-online.target
 

@@ -5,7 +5,7 @@ import AppKit
 final class WhatsNewWindowController: NSWindowController, NSWindowDelegate {
     private static var current: WhatsNewWindowController?
     private static let seenKey = "zonic.lastSeenVersion"
-    private static let repo = "SmartSparkCoding/zonic"
+    private static let repo = "JacobNavaratne/zonic"
 
     private let version: String
     private let scrollView = NSScrollView()

@@ -7,7 +7,7 @@ import CryptoKit
 final class Updater: NSObject {
     static let shared = Updater()
 
-    private let repo = "SmartSparkCoding/zonic"
+    private let repo = "JacobNavaratne/zonic"
     private var isChecking = false
     private var isInstalling = false
     private var panel: UpdatePanel?

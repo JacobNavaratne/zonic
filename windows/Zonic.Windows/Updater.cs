@@ -17,7 +17,7 @@ public sealed class Updater
 {
     public static Updater Shared { get; } = new();
 
-    private const string Repo = "SmartSparkCoding/zonic";
+    private const string Repo = "JacobNavaratne/zonic";
     private readonly HttpClient _http = new() { Timeout = TimeSpan.FromSeconds(30) };
     private bool _busy;
 

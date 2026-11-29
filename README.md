@@ -4,16 +4,16 @@
 </h1>
 <h3 align="center">A tiny native macOS client for Amazon Music</h3>
 <div align="center">
-  <img alt="GitHub Release" src="https://img.shields.io/github/v/release/SmartSparkCoding/zonic?logo=github&label=Latest%20Build">
-  <img alt="GitHub Downloads (all assets, all releases)" src="https://img.shields.io/github/downloads/SmartSparkCoding/zonic/total?label=Downloads&logo=github">
-  <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/SmartSparkCoding/zonic?style=flat&label=Stars&color=yellow">
+  <img alt="GitHub Release" src="https://img.shields.io/github/v/release/JacobNavaratne/zonic?logo=github&label=Latest%20Build">
+  <img alt="GitHub Downloads (all assets, all releases)" src="https://img.shields.io/github/downloads/JacobNavaratne/zonic/total?label=Downloads&logo=github">
+  <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/JacobNavaratne/zonic?style=flat&label=Stars&color=yellow">
   <img alt="Platform" src="https://img.shields.io/badge/macOS-12%2B-blue">
-  <img alt="License" src="https://img.shields.io/github/license/SmartSparkCoding/zonic?label=License">
+  <img alt="License" src="https://img.shields.io/github/license/JacobNavaratne/zonic?label=License">
 </div>
 
 > [!NOTE]
 > This project was built with [Gorkie](https://github.com/techwithanirudh/gorkie), and OpenCode, both of which are an AI assistant.
-> The code, the releases and this README were written by AI, with [Jacob](https://github.com/SmartSparkCoding)
+> The code, the releases and this README were written by AI, with [Jacob](https://github.com/JacobNavaratne)
 > directing, testing and deciding what ships. Every build is built and published by GitHub Actions from
 > the source in this repo, so you can read exactly what you are running.
 
@@ -56,7 +56,7 @@ Named the way [Slick](https://github.com/3kh0/slick) is named after Slack. Zonic
 ## Installation
 
 Zonic is macOS only, on Apple silicon or Intel, macOS 12 or newer. Grab the `.dmg` from the
-[latest release](https://github.com/SmartSparkCoding/zonic/releases/latest).
+[latest release](https://github.com/JacobNavaratne/zonic/releases/latest).
 
 1. Open the dmg and drag **Zonic** into Applications.
 2. The build is signed ad-hoc rather than with an Apple Developer certificate, so Gatekeeper will
@@ -74,7 +74,7 @@ Zonic is macOS only, on Apple silicon or Intel, macOS 12 or newer. Grab the `.dm
 Needs the Xcode command line tools (`xcode-select --install`).
 
 ```bash
-git clone https://github.com/SmartSparkCoding/zonic
+git clone https://github.com/JacobNavaratne/zonic
 cd zonic
 ./scripts/build-app.sh        # build/Zonic.app, then dist/*.dmg and .zip
 VERSION=1.0.0 ./scripts/build-app.sh
